@@ -1,0 +1,17 @@
+<div class="level1 d-flex flex-column justify-content-center align-items-center vh-100 bg-light text-center p-4">
+  <h2 class="mb-4 text-warning">Niveau 1 : Addition</h2>
+  
+  <p class="fs-5 mb-3">Combien font <strong>{{ number1 }}</strong> + <strong>{{ number2 }}</strong> ?</p>
+  
+  <div class="mb-3 w-50">
+    <input 
+      type="number" 
+      [(ngModel)]="userAnswer" 
+      placeholder="Votre réponse" 
+      class="form-control form-control-lg text-center"
+    />
+  </div>
+  
+  <button class="btn btn-primary btn-lg" (click)="validateLevel()">Valider</button>
+</div>
+

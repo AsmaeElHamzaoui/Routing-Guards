@@ -1,0 +1,16 @@
+<div class="level2 d-flex flex-column justify-content-center align-items-center vh-100 bg-light text-center p-4">
+  <h2 class="mb-4 text-success">Niveau 2 : Complétez le mot correct</h2>
+  
+  <p class="fs-5 mb-3">Quel framework est utilisé pour ce jeu ?</p>
+  
+  <div class="mb-3 w-50">
+    <input 
+      type="text" 
+      [(ngModel)]="answer" 
+      placeholder="Votre réponse" 
+      class="form-control form-control-lg text-center"
+    />
+  </div>
+  
+  <button class="btn btn-success btn-lg" (click)="validateLevel()">Valider</button>
+</div>

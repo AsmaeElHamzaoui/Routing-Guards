@@ -1,0 +1,24 @@
+<div class="level3 d-flex flex-column justify-content-center align-items-center vh-100 bg-light text-center p-4">
+  <h2 class="mb-4 text-warning">Niveau 3 : Choisir la bonne réponse</h2>
+  
+  <p class="fs-5 mb-4">Quel est le meilleur framework frontend ?</p>
+  
+  <div class="mb-3 d-flex flex-column align-items-start w-50">
+    <div class="form-check mb-2">
+      <input class="form-check-input" type="radio" name="answer" id="optionA" value="Option A" [(ngModel)]="selectedAnswer">
+      <label class="form-check-label" for="optionA">Option A</label>
+    </div>
+    
+    <div class="form-check mb-2">
+      <input class="form-check-input" type="radio" name="answer" id="optionB" value="Option B" [(ngModel)]="selectedAnswer">
+      <label class="form-check-label" for="optionB">Option B</label>
+    </div>
+    
+    <div class="form-check mb-2">
+      <input class="form-check-input" type="radio" name="answer" id="optionC" value="Option C" [(ngModel)]="selectedAnswer">
+      <label class="form-check-label" for="optionC">Option C</label>
+    </div>
+  </div>
+  
+  <button class="btn btn-warning btn-lg" (click)="validateLevel()">Valider</button>
+</div>
